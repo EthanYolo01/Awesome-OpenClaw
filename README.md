@@ -732,6 +732,7 @@ openclaw secureclaw harden
 | [skill-guard](https://clawhub.ai/jamesOuttake/skill-guard) | Scan ClawHub skills for security vulnerabilities before installing — detects prompt injection, malware payloads, hardcoded keys and other threats |
 | [agent-audit-trail skill](https://clawhub.ai/community/agent-audit-trail) | Tamper-evident hash-chained action logging |
 | [agent-access-control skill](https://clawhub.ai/community/agent-access-control) | Tiered access control per user/channel |
+| [agent-costguard-railway](https://github.com/spleyapp/agent-costguard-railway) | Open-source (MIT) hard daily USD spend-cap proxy, MCP allowlist firewall, and webhook rate-limiter with 1-click Docker/Railway deploy to stop runaway agent API bills |
 
 ### Secure Deployment: Nginx Reverse Proxy
 
