@@ -466,6 +466,7 @@ openclaw mcp add --local /path/to/my-mcp-server --name local-tools
 | [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | Database | Read-only PostgreSQL access |
 | [slack-mcp](https://mcp.slack.com) | Comms | Official Slack MCP |
 | [gmail-mcp](https://gmail.mcp.claude.com) | Email | Gmail via MCP |
+| [imba-wallet-mcp](https://github.com/IMBAwallet/agent-mcp) | Payments / Commerce | Hosted Streamable HTTP Docs & Ed25519 Spend MCP servers for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards from a prepaid balance with zero crypto-withdrawal endpoints |
 
 Browse 13,000+ MCP servers at [mcp.so](https://mcp.so) or the [official MCP server directory](https://github.com/modelcontextprotocol/servers).
 
