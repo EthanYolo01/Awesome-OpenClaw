@@ -380,6 +380,7 @@ openclaw skill remove steipete/slack
 |---|---|---|
 | `playwright-mcp` | Full browser automation — browse, click, scrape, fill forms | Most-installed skill |
 | `agentmail` | AI email triage, auto-replies, LLM-driven inbox management | 30–50% inbox time reduction (reported) |
+| [`mcpmails-physical`](https://github.com/FlicLabs/mcpmails-mcp) | Physical USPS mail (postcards, First-Class & Certified Mail, checks, EDDM) + custom-domain email via MCP & x402 Base USDC | Streamable HTTP (`mcpmails.com/mcp`) |
 | `notion-direct` | Bidirectional Notion sync | Best knowledge management integration |
 | `obsidian-direct` | Reads/writes Obsidian vault directly | For Markdown-native PKM users |
 | `google-calendar` | Full calendar management, natural language | "Book a meeting Tuesday afternoon" just works |
