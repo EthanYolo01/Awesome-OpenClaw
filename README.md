@@ -873,6 +873,7 @@ n8n is a visual workflow automation tool for non-technical users. OpenClaw is a 
 |---|---|
 | [openclaw-dashboard](https://github.com/tugcantopaloglu/openclaw-dashboard) | Secure real-time monitoring dashboard with authentication, TOTP MFA, cost tracking, live data streaming and memory browser |
 | [cost-tracker skill](https://clawhub.ai/community/cost-tracker) | Per-conversation API cost tracking with budget alerts |
+| [Work Address OpenClaw adapter](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker-openclaw) | Records supported gateway run durations against a fixed client project | Useful for teams that review OpenClaw runtime separately from human hours in a client report |
 
 ### Cost Optimization
 
