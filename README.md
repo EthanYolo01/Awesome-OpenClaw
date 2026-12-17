@@ -614,6 +614,7 @@ See [nix-openclaw](https://github.com/openclaw/nix-openclaw) for the community N
 | Tool | Description |
 |---|---|
 | [agent-access-control skill](https://clawhub.ai/community/agent-access-control) | Tiered access control — restrict which users trigger which actions |
+| [hookwall](https://github.com/joey-zhou/hookwall) | `<2MB` zero-dependency Rust real-time hook firewall (`#![forbid(unsafe_code)]`) wiring OpenClaw `before_tool_call` / `tool_result_persist` / `message_received` hooks to decode invisible Unicode `U+E0000` injections and block ChainDrop, Slopsquatting, and secret exfiltration in `<1ms` with SHA-256 hash-chained audit logs |
 
 ### Multi-Tenancy Patterns
 

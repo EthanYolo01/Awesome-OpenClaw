@@ -724,6 +724,7 @@ openclaw secureclaw harden
 | [skill-guard](https://clawhub.ai/jamesOuttake/skill-guard) | 安装 ClawHub Skill 前扫描安全漏洞，检测提示注入、恶意软件载荷、硬编码密钥等威胁；将 mcp-scan 预检封装进 clawhub 安装流程 |
 | [agent-audit-trail skill](https://clawhub.ai/community/agent-audit-trail) | 防篡改哈希链式操作日志 |
 | [agent-access-control skill](https://clawhub.ai/community/agent-access-control) | 按用户/频道的分层访问控制 |
+| [hookwall](https://github.com/joey-zhou/hookwall) | `<2MB` 零依赖纯安全 Rust 实时钩子防火墙（`#![forbid(unsafe_code)]`），原生接入 OpenClaw `before_tool_call` / `tool_result_persist` / `message_received` 钩子，`<1ms` 解码隐藏 Unicode `U+E0000` 注入并阻断 ChainDrop 配置篡改、Slopsquatting 仿冒包与密钥外泄，内置 SHA-256 哈希链审计日志 |
 
 ### 安全部署：Nginx 反向代理
 
