@@ -934,6 +934,7 @@ n8n is a visual workflow automation tool for non-technical users. OpenClaw is a 
 - [OpenClaw New Features 2026](https://openclaw.ai/blog/) — Official blog roundup
 - [Best Skills, Plugins and Automations: The Ultimate Guide](https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/)
 - [Maximize Efficiency: Top 10 Plugins for 2026](https://openclawforge.com/blog/best-openclaw-plugins-productivity-2026/)
+- [Recover an Existing Video Job in OpenClaw (Chinese)](https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn/blob/1310974375dfa99c0b5be62af9b3528294a7dc36/usecases/maestro-video-task-recovery.md) — Set a one-tool MCP allowlist and retrieve a video job by its original ID after an interruption.
 
 ### Security
 - [CVE-2026-25253 Post-mortem](https://openclaw.ai/blog/) — Official security analysis
