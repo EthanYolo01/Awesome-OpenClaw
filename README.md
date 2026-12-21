@@ -490,6 +490,7 @@ Browse 13,000+ MCP servers at [mcp.so](https://mcp.so) or the [official MCP serv
 | [OpenClaw for macOS](https://docs.openclaw.ai/platforms/macos) | macOS | Menu bar companion app; manages/connects to local Gateway and exposes macOS capabilities as nodes to the agent |
 | [OpenClaw Manager](https://github.com/miaoxworld/openclaw-manager) | macOS / Windows | Desktop chat interface with visual file management |
 | [OpenClaw Windows Hub](https://github.com/openclaw/openclaw-windows-node) | Windows | Windows companion suite for OpenClaw (AI personal assistant) |
+| [ReMynd MCP](https://github.com/move37-com/remynd-mcp) | macOS | MCP server giving Claude Code, Codex, or any MCP agent local photographic memory stored on your computer by default. |
 
 ### Mobile
 
