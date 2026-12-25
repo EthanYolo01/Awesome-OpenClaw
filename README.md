@@ -466,6 +466,7 @@ openclaw mcp add --local /path/to/my-mcp-server --name local-tools
 | [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | Database | Read-only PostgreSQL access |
 | [slack-mcp](https://mcp.slack.com) | Comms | Official Slack MCP |
 | [gmail-mcp](https://gmail.mcp.claude.com) | Email | Gmail via MCP |
+| [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) | Audio & Music | 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage rig, tuner & MIDI tools via Streamable HTTP MCP + 8 Agent Skills |
 
 Browse 13,000+ MCP servers at [mcp.so](https://mcp.so) or the [official MCP server directory](https://github.com/modelcontextprotocol/servers).
 

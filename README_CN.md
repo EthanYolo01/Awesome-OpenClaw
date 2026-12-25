@@ -468,6 +468,7 @@ openclaw mcp add --local /path/to/my-mcp-server --name local-tools
 | [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | 数据库 | 只读 PostgreSQL 访问 |
 | [slack-mcp](https://mcp.slack.com) | 通讯 | Slack 官方 MCP |
 | [gmail-mcp](https://gmail.mcp.claude.com) | 邮件 | Gmail MCP 集成 |
+| [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) | 音频与音乐 | 36 款免费非 AI 母带、LUFS、封面、分轨、版税 CSV 审计、混音质检、DJ/舞台与吉他硬件工具，提供 Streamable HTTP MCP 与 8 个 Agent Skills |
 
 在 [mcp.so](https://mcp.so) 或[官方 MCP 服务器目录](https://github.com/modelcontextprotocol/servers)浏览 13,000+ 个 MCP 服务器。
 
