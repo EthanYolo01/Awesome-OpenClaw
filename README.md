@@ -466,6 +466,7 @@ openclaw mcp add --local /path/to/my-mcp-server --name local-tools
 | [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | Database | Read-only PostgreSQL access |
 | [slack-mcp](https://mcp.slack.com) | Comms | Official Slack MCP |
 | [gmail-mcp](https://gmail.mcp.claude.com) | Email | Gmail via MCP |
+| [FreeKitHub](https://github.com/richardor/freekithub-skill) | Files & translation | Agent Skill plus local stdio and remote HTTP MCP (`https://freekithub.com/mcp`) that finds the right page among 81 browser tools in 19 languages, such as PDF compression, a natural-language PDF workflow, and JSON/SRT batch translation |
 
 Browse 13,000+ MCP servers at [mcp.so](https://mcp.so) or the [official MCP server directory](https://github.com/modelcontextprotocol/servers).
 

@@ -468,6 +468,7 @@ openclaw mcp add --local /path/to/my-mcp-server --name local-tools
 | [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | 数据库 | 只读 PostgreSQL 访问 |
 | [slack-mcp](https://mcp.slack.com) | 通讯 | Slack 官方 MCP |
 | [gmail-mcp](https://gmail.mcp.claude.com) | 邮件 | Gmail MCP 集成 |
+| [FreeKitHub](https://github.com/richardor/freekithub-skill) | 文件与翻译 | Agent Skill，提供本地 stdio 和远程 HTTP MCP（`https://freekithub.com/mcp`），可在 19 种语言的 81 个浏览器工具中找到合适的页面，例如 PDF 压缩、自然语言 PDF 工作流和 JSON/SRT 批量翻译 |
 
 在 [mcp.so](https://mcp.so) 或[官方 MCP 服务器目录](https://github.com/modelcontextprotocol/servers)浏览 13,000+ 个 MCP 服务器。
 
