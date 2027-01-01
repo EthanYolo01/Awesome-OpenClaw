@@ -44,7 +44,7 @@ Thank you for helping make this list better! This document explains how to contr
 1. Fork the repo
 2. Add your entry to the appropriate section in `README.md`
 3. Follow the format (see below)
-4. Submit a PR using the [Add Resource PR template](.github/PULL_REQUEST_TEMPLATE.md)
+4. Submit a PR using the [Add Resource PR template](add_resource.md)
 
 ### For New Sections
 
