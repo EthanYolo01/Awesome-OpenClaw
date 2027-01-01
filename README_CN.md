@@ -468,6 +468,7 @@ openclaw mcp add --local /path/to/my-mcp-server --name local-tools
 | [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | 数据库 | 只读 PostgreSQL 访问 |
 | [slack-mcp](https://mcp.slack.com) | 通讯 | Slack 官方 MCP |
 | [gmail-mcp](https://gmail.mcp.claude.com) | 邮件 | Gmail MCP 集成 |
+| [Jobs API](https://github.com/thejobsapi/mcp-server) | 职位搜索 | 按职位名称或城市筛选招聘信息，查看申请链接。无需密钥即可试用美国职位样本。 |
 
 在 [mcp.so](https://mcp.so) 或[官方 MCP 服务器目录](https://github.com/modelcontextprotocol/servers)浏览 13,000+ 个 MCP 服务器。
 
